@@ -85,7 +85,7 @@ class BalanceItemType
     /**
      * Částka zůstatku (do verze 2.0).
      */
-    private ?mixed $amountRemain = null;
+    private mixed $amountRemain = null;
 
     /**
      * Částky v CZK (od verze 2.0).

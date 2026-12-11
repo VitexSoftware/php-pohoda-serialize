@@ -40,7 +40,7 @@ class ForeignCurrencyType
     /**
      * Částka zůstatku (cizí měna).
      */
-    private ?mixed $amountRemain = null;
+    private mixed $amountRemain = null;
 
     /**
      * Kurz použitý pro výpočet částek v cízí měně.

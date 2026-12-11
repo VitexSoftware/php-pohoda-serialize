@@ -35,7 +35,7 @@ class HomeCurrencyType
     /**
      * Částka zůstatku.
      */
-    private ?mixed $amountRemain = null;
+    private mixed $amountRemain = null;
 
     /**
      * Gets as amountMD.

@@ -16,6 +16,7 @@
         }
     },
     "require": {
+        "php": ">=8.2",
         "goetas-webservices/xsd2php-runtime": "^0.2",
         "jms/serializer": "^3.0",
         "symfony/yaml": "^7.3"
